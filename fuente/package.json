@@ -1,0 +1,8 @@
+{
+  "name": "la-tasquita-de-jane",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
